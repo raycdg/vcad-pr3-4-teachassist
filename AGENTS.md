@@ -12,8 +12,8 @@
 ```
 
 ## Стек технологий
-- **Frontend**: VueJS, Vuetify, VeeValidate, Vite
-- **Backend**: ASP.NET Core, Entity Framework Core
+- **Frontend**: VueJS, Vuetify, Vite, язык JavaScript
+- **Backend**: ASP.NET Core, Entity Framework Core, язык C#
 - **Database**: PostgreSQL
 - **Auth**: JWT
 
@@ -27,7 +27,7 @@
 
 ## Frontend
 - **Размещение**: вся UI часть размещается в `frontend/`
-- **Формы ввода**: валидация всего пользовательского ввода через VeeValidate
+- **Формы ввода**: валидация всего пользовательского ввода
 
 ## Ограничения
 - никогда не читать файлы *.prompt

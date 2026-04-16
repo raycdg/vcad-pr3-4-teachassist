@@ -24,4 +24,4 @@
 Frontend: VueJS 3 + Vuetify 3 + Vite + Pinia
 Backend: ASP.NET Core 10 + Entity Framework Core
 Database: PostgreSQL, сервер расположен: localhost:5433 логин postgres пароль postgres, название БД teachassist_3_1
-Auth: JWT
+

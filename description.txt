@@ -21,7 +21,7 @@
 - администратор: полный доступ ко всем функциям продукта.
 
 Стек технологий:
-Frontend: VueJS 3 + Vuetify 3 + Vite + Pinia
+Frontend: VueJS + Vuetify + Pinia + Axios + Vite
 Backend: ASP.NET Core 10 + Entity Framework Core
 Database: PostgreSQL, сервер расположен: localhost:5433 логин postgres пароль postgres, название БД teachassist_3_1
-
+Tests backend: xUnit, InMemory database

@@ -16,6 +16,12 @@
       :loading="store.loading"
       item-value="id"
     >
+      <template #item.students="{ item }">
+        <v-btn variant="text" size="small" @click="router.push(`/groups/${item.id}`)">
+          <v-icon start>mdi-account-multiple</v-icon>
+          Students
+        </v-btn>
+      </template>
       <template #item.actions="{ item }">
         <v-btn icon size="small" variant="text" @click="openEdit(item)">
           <v-icon>mdi-pencil</v-icon>
@@ -75,14 +81,17 @@
 
 <script setup>
 import { ref, computed } from 'vue'
+import { useRouter } from 'vue-router'
 import { useGroupsStore } from '../stores/groups'
 
+const router = useRouter()
 const store = useGroupsStore()
 
 const headers = [
   { title: 'Name', key: 'name' },
   { title: 'Short Name', key: 'shortName' },
   { title: 'Year', key: 'yearStarted' },
+  { title: '', key: 'students', sortable: false },
   { title: 'Actions', key: 'actions', sortable: false },
 ]
 
